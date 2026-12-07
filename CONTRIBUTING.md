@@ -6,7 +6,8 @@ must use an explicitly supplied room and disposable profile, and must not send L
 chat commands, hints, or item grants. Never commit personal saves, room addresses, slot names,
 passwords, APWorlds or downloaded toolchains.
 
-A change to shared/runtime must be tested through both the main tracker and Spicy. Preserve the
+A change to shared/runtime must be tested through the main tracker. Spicy64Tracker keeps its own
+copy of these files in its own repository. Preserve the
 legacy frontend behavior unless a UI change is specifically intended. Add regression tests for
 protocol ordering, empty inventories, stale snapshots and migration changes.
 

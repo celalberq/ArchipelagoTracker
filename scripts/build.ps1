@@ -1,7 +1,4 @@
-param([ValidateSet('all',
-        'archipelago',
-        'spicy',
-        'ttyd')][string]$App = 'all',
+param([ValidateSet('all', 'archipelago')][string]$App = 'all',
     [string]$Godot = $env:GODOT_EXE,
     [string]$Template = $env:GODOT_TEMPLATE)
 $ErrorActionPreference = 'Stop'

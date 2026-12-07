@@ -26,6 +26,13 @@ class DistributionTests(unittest.TestCase):
             self.assertNotIn(path.name, private)
             self.assertNotIn(path.suffix, {".exe", ".dll", ".pck", ".pyc", ".log"})
 
+    def test_shared_runtime_is_included_by_builder(self):
+        text = (ROOT / "scripts/build.py").read_text()
+        for name in ['Resolve-Dependency.ps1', 'TrackerRuntime.py', 'LogicBridge.ps1']:
+            self.assertIn(name, text)
+            self.assertTrue((ROOT / "shared/runtime" / name).is_file())
+        self.assertTrue((ROOT / ".github/workflows/windows.yml").is_file())
+
     def test_defaults_have_no_connection_or_progress(self):
         config = json.loads((ROOT / "apps/archipelago/src/APSettings.defaults.json").read_text())
         self.assertEqual(config["games"], [])
@@ -33,21 +40,8 @@ class DistributionTests(unittest.TestCase):
         self.assertEqual(config["universal_tracker"]["executable_path"], "")
         self.assertEqual(config["tracker_yaml_directory"], "RoomYAMLs")
 
-    def test_shared_runtime_is_included_by_builder(self):
-        text = (ROOT / "scripts/build.py").read_text()
-        for name in [
-            "Resolve-Dependency.ps1",
-            "TrackerRuntime.py",
-            "NativeKitchen.py",
-            "LogicBridge.ps1",
-        ]:
-            self.assertIn(name, text)
-        self.assertTrue((ROOT / ".github/workflows/windows.yml").is_file())
-
-    def test_catalogs_match_retained_frontends(self):
-        recipes = json.loads((ROOT / "data/ttyd/recipes.json").read_text())
+    def test_spicy_catalog_matches_retained_frontend(self):
         catalog = json.loads((ROOT / "data/spicy/catalog.json").read_text())
-        self.assertEqual(len(recipes), 86)
         self.assertEqual(len(catalog["displayOrder"]), 46)
         self.assertEqual(len(catalog["rows"]), 52)
 

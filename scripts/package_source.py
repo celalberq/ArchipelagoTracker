@@ -32,10 +32,10 @@ def source_files():
 def main():
     version = (ROOT / "VERSION").read_text().strip()
     (ROOT / "dist").mkdir(exist_ok=True)
-    archive = ROOT / "dist" / f"ArchipelagoTrackerSuite-{version}-source.zip"
+    archive = ROOT / "dist" / f"ArchipelagoTracker-{version}-source.zip"
     with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as package:
         for path in source_files():
-            package.write(path, "ArchipelagoTrackerSuite/" + path.relative_to(ROOT).as_posix())
+            package.write(path, "ArchipelagoTracker/" + path.relative_to(ROOT).as_posix())
     entries = [
         hashlib.sha256(p.read_bytes()).hexdigest() + "  " + p.name
         for p in sorted((ROOT / "dist").glob("*.zip"))

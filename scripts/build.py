@@ -13,7 +13,7 @@ from windows_icon import set_windows_icon
 
 ROOT = Path(__file__).resolve().parents[1]
 VERSION = (ROOT / "VERSION").read_text().strip()
-NAMES = {"archipelago": "ArchipelagoTracker", "spicy": "Spicy64Tracker", "ttyd": "TTYDCooking"}
+NAMES = {"archipelago": "ArchipelagoTracker"}
 RUNTIME = [
     "Resolve-Dependency.ps1",
     "TrackerRuntime.ps1",
@@ -30,14 +30,10 @@ def run(arguments, **kwargs):
 
 def common(app, output):
     (output / "runtime").mkdir(parents=True)
-    runtime = (
-        RUNTIME + ["LogicBridge.ps1"]
-        if app == "archipelago"
-        else RUNTIME if app == "spicy" else ["Resolve-Dependency.ps1", "NativeKitchen.py"]
-    )
+    runtime = RUNTIME + ["LogicBridge.ps1"]
     for name in runtime:
         shutil.copy2(ROOT / "shared/runtime" / name, output / "runtime" / name)
-    data_key = "ttyd" if app == "ttyd" else "spicy"
+    data_key = "spicy"
     shutil.copytree(ROOT / "data" / data_key, output / "data" / data_key)
     for name in ["LICENSE.txt", "THIRD_PARTY_NOTICES.md"]:
         shutil.copy2(ROOT / name, output / name)
@@ -47,30 +43,6 @@ def common(app, output):
         shutil.copy2(ROOT / "docs" / name, output / "docs" / name)
     shutil.copytree(ROOT / "docs/licenses", output / "docs/licenses")
     (output / "version.json").write_text(json.dumps({"app": app, "version": VERSION}, indent=2))
-
-
-def native(app, output):
-    compiler = Path(os.environ["WINDIR"]) / "Microsoft.NET/Framework64/v4.0.30319/csc.exe"
-    sources = sorted((ROOT / "apps" / app / "src").glob("*.cs")) + sorted(
-        (ROOT / "shared/native").glob("*.cs")
-    )
-    args = [compiler, "/nologo", "/target:winexe", "/platform:x64"]
-    args += [
-        "/reference:" + name + ".dll"
-        for name in [
-            "System.Windows.Forms",
-            "System.Drawing",
-            "System.Web.Extensions",
-            "System.Core",
-            "System.Net.Http",
-        ]
-    ]
-    args += [
-        f'/win32icon:{ROOT / "data" / app / "app-icon.ico"}',
-        f'/out:{output / (NAMES[app]+".exe")}',
-        *sources,
-    ]
-    run(args)
 
 
 def godot(output, editor, template, stage):
@@ -141,10 +113,7 @@ def main():
         output = stage / NAMES[app]
         output.mkdir()
         common(app, output)
-        if app == "archipelago":
-            godot(output, args.godot, args.template, stage)
-        else:
-            native(app, output)
+        godot(output, args.godot, args.template, stage)
         archive = ROOT / "dist" / f"{NAMES[app]}-{VERSION}-windows-x64.zip"
         with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as package:
             for path in sorted(output.rglob("*")):

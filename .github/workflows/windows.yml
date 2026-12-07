@@ -1,4 +1,4 @@
-name: Build and test Windows trackers
+name: Build and test ArchipelagoTracker
 on:
   workflow_dispatch:
   push:
@@ -20,7 +20,7 @@ jobs:
       - name: Download pinned Godot tools and verify hashes
         shell: pwsh
         run: ./scripts/fetch_godot.ps1
-      - name: Build all three apps
+      - name: Build
         run: python scripts/build.py
       - name: Verify fresh downloads and native rendering
         run: python scripts/verify.py
@@ -29,7 +29,7 @@ jobs:
       - name: Upload tested ZIPs
         uses: actions/upload-artifact@v4
         with:
-          name: ArchipelagoTrackerSuite-Windows
+          name: ArchipelagoTracker-Windows
           path: |
             dist/*.zip
             dist/SHA256SUMS.txt
