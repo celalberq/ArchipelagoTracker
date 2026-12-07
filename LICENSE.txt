@@ -1,0 +1,11 @@
+ArchipelagoCounter original license and attribution
+Original author: SimplyBLG
+Source: https://github.com/SimplyBLGDev/ArchipelagoCounter
+
+This software is free to use and modify by anyone for any non-commercial venture or purpose, however, this license and attribution must remain intact.
+
+If you use it on a stream please credit @SimplyBLG (https://www.twitch.tv/simplyblg) if you feel like it and let me know.
+
+Feel free to contact me if you want a custom layout made for you or to ask any questions.
+
+These original terms are retained for the derived tracker suite. No MIT or other replacement license is asserted. See docs/LICENSING.md for provenance and remaining publication questions.

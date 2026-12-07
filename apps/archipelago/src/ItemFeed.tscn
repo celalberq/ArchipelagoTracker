@@ -1,0 +1,52 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://LayoutTool/LayoutTool_Log.gd" id="1"]
+[ext_resource type="Script" path="res://LayoutTool/GameSummary.gd" id="2"]
+
+[ext_resource type="Script" path="res://LayoutTool/LogicChecks.gd" id="3"]
+
+[node name="ItemFeed" type="VBoxContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 4
+
+[node name="Toolbar" type="HBoxContainer" parent="."]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 36)
+
+[node name="BodyScroll" type="ScrollContainer" parent="."]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Content" type="VBoxContainer" parent="BodyScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="GameSummary" type="VBoxContainer" parent="BodyScroll/Content"]
+layout_mode = 2
+script = ExtResource("2")
+
+[node name="Log" type="PanelContainer" parent="BodyScroll/Content" node_paths=PackedStringArray("label")]
+layout_mode = 2
+size_flags_vertical = 1
+custom_minimum_size = Vector2(0, 145)
+script = ExtResource("1")
+label = NodePath("RichTextLabel")
+print_excluded_locations = true
+
+[node name="RichTextLabel" type="RichTextLabel" parent="BodyScroll/Content/Log"]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 14
+theme_override_font_sizes/bold_font_size = 14
+bbcode_enabled = true
+scroll_following = true
+selection_enabled = true
+
+[node name="LogicChecks" type="VBoxContainer" parent="BodyScroll/Content"]
+layout_mode = 2
+script = ExtResource("3")

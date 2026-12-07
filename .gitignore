@@ -1,27 +1,24 @@
-# Godot 4+ specific ignores
+build/
+dist/
+.tools/
 .godot/
-/android/
-
-# Godot-specific ignores
-.import/
-export.cfg
-export_presets.cfg
-*.tmp
-
-# Imported translations (automatically generated from CSV files)
-*.translation
-
-# Mono-specific ignores
-.mono/
-data_*/
-mono_crash.*.json
-*.csproj.old
-*.csproj.old.*
-
-# System/tool-specific ignores
-.directory
-.DS_Store
-*~
-*.blend1
-/.build
-/.vscode
+**/.godot/
+__pycache__/
+*.py[cod]
+*.log
+*.exe
+*.pck
+*.dll
+.env*
+APSettings.json
+native-state.json
+progress.json
+settings.json
+runtime-settings.json
+user-data/
+profiles/
+room_logs/
+tracker_status/
+RoomYAMLs/
+.runtime/
+work/

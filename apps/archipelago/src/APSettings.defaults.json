@@ -1,0 +1,25 @@
+{
+  "archipelago_connection_data": {
+    "url": "wss://archipelago.gg:38281",
+    "password": "",
+    "version": {
+      "major": 0,
+      "minor": 6,
+      "build": 0
+    }
+  },
+  "games": [],
+  "conditions": {},
+  "log_colors": {
+    "timestamp": "ffffff9b",
+    "item": "596bff",
+    "location": "00ff00",
+    "default_slot": "ff0000",
+    "slots": {}
+  },
+  "universal_tracker": {
+    "executable_path": "",
+    "refresh_interval": 2
+  },
+  "tracker_yaml_directory": "RoomYAMLs"
+}

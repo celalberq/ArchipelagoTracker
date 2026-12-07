@@ -1,0 +1,1054 @@
+{
+  "rows": [
+    {
+      "id": "normal:Bob-omb Battlefield",
+      "name": "Bob-omb Battlefield entrance",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Bob-omb Battlefield",
+      "short": "BoB",
+      "protocol": 91,
+      "bit": 0,
+      "stream": 0,
+      "mapKey": "91"
+    },
+    {
+      "id": "normal:Whomp's Fortress",
+      "name": "Whomp's Fortress entrance",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Whomp's Fortress",
+      "short": "WF",
+      "protocol": 241,
+      "bit": 1,
+      "stream": 0,
+      "mapKey": "241"
+    },
+    {
+      "id": "normal:Jolly Roger Bay",
+      "name": "Jolly Roger Bay entrance",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Jolly Roger Bay",
+      "short": "JRB",
+      "protocol": 121,
+      "bit": 2,
+      "stream": 0,
+      "mapKey": "121"
+    },
+    {
+      "id": "normal:Cool, Cool Mountain",
+      "name": "Cool, Cool Mountain entrance",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Cool, Cool Mountain",
+      "short": "CCM",
+      "protocol": 51,
+      "bit": 3,
+      "stream": 0,
+      "mapKey": "51"
+    },
+    {
+      "id": "normal:Big Boo's Haunt",
+      "name": "Big Boo's Haunt entrance",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Big Boo's Haunt",
+      "short": "BBH",
+      "protocol": 41,
+      "bit": 4,
+      "stream": 0,
+      "mapKey": "41"
+    },
+    {
+      "id": "normal:Hazy Maze Cave",
+      "name": "Hazy Maze Cave entrance",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Hazy Maze Cave",
+      "short": "HMC",
+      "protocol": 71,
+      "bit": 5,
+      "stream": 0,
+      "mapKey": "71"
+    },
+    {
+      "id": "normal:Lethal Lava Land",
+      "name": "Lethal Lava Land entrance",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Lethal Lava Land",
+      "short": "LLL",
+      "protocol": 221,
+      "bit": 6,
+      "stream": 0,
+      "mapKey": "221"
+    },
+    {
+      "id": "normal:Shifting Sand Land",
+      "name": "Shifting Sand Land entrance",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Shifting Sand Land",
+      "short": "SSL",
+      "protocol": 81,
+      "bit": 7,
+      "stream": 0,
+      "mapKey": "81"
+    },
+    {
+      "id": "normal:Dire, Dire Docks",
+      "name": "Dire, Dire Docks entrance",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Dire, Dire Docks",
+      "short": "DDD",
+      "protocol": 231,
+      "bit": 8,
+      "stream": 0,
+      "mapKey": "231"
+    },
+    {
+      "id": "normal:Snowman's Land",
+      "name": "Snowman's Land entrance",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Snowman's Land",
+      "short": "SL",
+      "protocol": 101,
+      "bit": 9,
+      "stream": 0,
+      "mapKey": "101"
+    },
+    {
+      "id": "normal:Wet-Dry World Low",
+      "name": "Wet-Dry World painting \u00b7 bottom",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Wet-Dry World Low",
+      "short": "WDW bottom",
+      "protocol": 111,
+      "bit": 10,
+      "stream": 0,
+      "mapKey": "111"
+    },
+    {
+      "id": "normal:Wet-Dry World Middle",
+      "name": "Wet-Dry World painting \u00b7 middle",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Wet-Dry World Middle",
+      "short": "WDW middle",
+      "protocol": 112,
+      "bit": 11,
+      "stream": 0,
+      "mapKey": "112"
+    },
+    {
+      "id": "normal:Wet-Dry World High",
+      "name": "Wet-Dry World painting \u00b7 top",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Wet-Dry World High",
+      "short": "WDW top",
+      "protocol": 113,
+      "bit": 12,
+      "stream": 0,
+      "mapKey": "113"
+    },
+    {
+      "id": "normal:Tall, Tall Mountain",
+      "name": "Tall, Tall Mountain entrance",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Tall, Tall Mountain",
+      "short": "TTM",
+      "protocol": 361,
+      "bit": 13,
+      "stream": 0,
+      "mapKey": "361"
+    },
+    {
+      "id": "normal:Tiny-Huge Island (Tiny)",
+      "name": "Tiny Island painting",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Tiny-Huge Island (Tiny)",
+      "short": "THI \u00b7 Tiny painting",
+      "protocol": 132,
+      "bit": 14,
+      "stream": 0,
+      "mapKey": "132"
+    },
+    {
+      "id": "normal:Tiny-Huge Island (Huge)",
+      "name": "Huge Island painting",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Tiny-Huge Island (Huge)",
+      "short": "THI \u00b7 Huge painting",
+      "protocol": 131,
+      "bit": 15,
+      "stream": 0,
+      "mapKey": "131"
+    },
+    {
+      "id": "normal:Tick Tock Clock Stopped Entrance",
+      "name": "Tick Tock Clock \u00b7 12 o\u2019clock",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Tick Tock Clock Stopped Entrance",
+      "short": "TTC \u00b7 12 o\u2019clock",
+      "protocol": 141,
+      "bit": 16,
+      "stream": 0,
+      "mapKey": "141"
+    },
+    {
+      "id": "normal:Tick Tock Clock Slow",
+      "name": "Tick Tock Clock \u00b7 3 o\u2019clock",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Tick Tock Clock Slow",
+      "short": "TTC \u00b7 3 o\u2019clock",
+      "protocol": 142,
+      "bit": 17,
+      "stream": 0,
+      "mapKey": "142"
+    },
+    {
+      "id": "normal:Tick Tock Clock Random",
+      "name": "Tick Tock Clock \u00b7 6 o\u2019clock",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Tick Tock Clock Random",
+      "short": "TTC \u00b7 6 o\u2019clock",
+      "protocol": 143,
+      "bit": 18,
+      "stream": 0,
+      "mapKey": "143"
+    },
+    {
+      "id": "normal:Tick Tock Clock Fast",
+      "name": "Tick Tock Clock \u00b7 9 o\u2019clock",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Tick Tock Clock Fast",
+      "short": "TTC \u00b7 9 o\u2019clock",
+      "protocol": 144,
+      "bit": 19,
+      "stream": 0,
+      "mapKey": "144"
+    },
+    {
+      "id": "normal:Rainbow Ride",
+      "name": "Rainbow Ride entrance",
+      "category": "Main courses",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Rainbow Ride",
+      "short": "RR",
+      "protocol": 151,
+      "bit": 20,
+      "stream": 0,
+      "mapKey": "151"
+    },
+    {
+      "id": "normal:Bowser in the Sky",
+      "name": "Bowser in the Sky entrance",
+      "category": "Secret stages",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Bowser in the Sky",
+      "short": "BitS",
+      "protocol": 211,
+      "bit": 21,
+      "stream": 0,
+      "mapKey": "211"
+    },
+    {
+      "id": "normal:The Princess's Secret Slide",
+      "name": "The Princess's Secret Slide entrance",
+      "category": "Secret stages",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads. PSS is available from the start in your run; its shuffled destination is discovered separately.",
+      "vanilla": "The Princess's Secret Slide",
+      "short": "PSS",
+      "protocol": 271,
+      "bit": 22,
+      "stream": 0,
+      "mapKey": "271"
+    },
+    {
+      "id": "normal:The Secret Aquarium",
+      "name": "The Secret Aquarium entrance",
+      "category": "Secret stages",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "The Secret Aquarium",
+      "short": "Aquarium",
+      "protocol": 201,
+      "bit": 23,
+      "stream": 0,
+      "mapKey": "201"
+    },
+    {
+      "id": "normal:Bowser in the Dark World",
+      "name": "Bowser in the Dark World entrance",
+      "category": "Secret stages",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Bowser in the Dark World",
+      "short": "BitDW",
+      "protocol": 171,
+      "bit": 24,
+      "stream": 0,
+      "mapKey": "171"
+    },
+    {
+      "id": "normal:Tower of the Wing Cap",
+      "name": "Tower of the Wing Cap entrance",
+      "category": "Secret stages",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Tower of the Wing Cap",
+      "short": "Wing Cap",
+      "protocol": 291,
+      "bit": 25,
+      "stream": 0,
+      "mapKey": "291"
+    },
+    {
+      "id": "normal:Cavern of the Metal Cap",
+      "name": "Cavern of the Metal Cap entrance",
+      "category": "Secret stages",
+      "owner": "Hazy Maze Cave",
+      "hint": "Entrance in Hazy Maze Cave, by the underground lake.",
+      "vanilla": "Cavern of the Metal Cap",
+      "short": "HMC \u00b7 Metal Cap cavern",
+      "protocol": 281,
+      "bit": 26,
+      "stream": 0,
+      "mapKey": "281"
+    },
+    {
+      "id": "normal:Vanish Cap Under the Moat",
+      "name": "Vanish Cap Under the Moat entrance",
+      "category": "Secret stages",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Vanish Cap Under the Moat",
+      "short": "Vanish Cap",
+      "protocol": 181,
+      "bit": 27,
+      "stream": 0,
+      "mapKey": "181"
+    },
+    {
+      "id": "normal:Bowser in the Fire Sea",
+      "name": "Bowser in the Fire Sea entrance",
+      "category": "Secret stages",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Bowser in the Fire Sea",
+      "short": "BitFS",
+      "protocol": 191,
+      "bit": 28,
+      "stream": 0,
+      "mapKey": "191"
+    },
+    {
+      "id": "normal:Wing Mario Over the Rainbow",
+      "name": "Wing Mario Over the Rainbow entrance",
+      "category": "Secret stages",
+      "owner": "castle",
+      "hint": "Physical entrance bearing this course name, regardless of where it leads.",
+      "vanilla": "Wing Mario Over the Rainbow",
+      "short": "WMotR",
+      "protocol": 311,
+      "bit": 29,
+      "stream": 0,
+      "mapKey": "311"
+    },
+    {
+      "id": "ccm_slide",
+      "name": "Cool, Cool Mountain - Chimney",
+      "category": "Sub-area entrances",
+      "owner": "Cool, Cool Mountain",
+      "hint": "Cool, cool mountain chimney",
+      "vanilla": "ccm_slide",
+      "short": "CCM \u00b7 Slide Outside Entrance (Chimney)",
+      "protocol": 1,
+      "stream": 1,
+      "bit": 0,
+      "mapKey": "ccm_slide"
+    },
+    {
+      "id": "sl_igloo",
+      "name": "Snowman's Land - Igloo Entrance",
+      "category": "Sub-area entrances",
+      "owner": "Snowman's Land",
+      "hint": "Snowman's land igloo entrance",
+      "vanilla": "sl_igloo",
+      "short": "SL \u00b7 Igloo Outside Entrance",
+      "protocol": 2,
+      "stream": 1,
+      "bit": 1,
+      "mapKey": "sl_igloo"
+    },
+    {
+      "id": "ttm_slide",
+      "name": "Tall, Tall Mountain - Secret Slide Entrance",
+      "category": "Sub-area entrances",
+      "owner": "Tall, Tall Mountain",
+      "hint": "Tall, tall mountain slide entrance",
+      "vanilla": "ttm_slide",
+      "short": "TTM \u00b7 Slide Outside Entrance",
+      "protocol": 3,
+      "stream": 1,
+      "bit": 2,
+      "mapKey": "ttm_slide"
+    },
+    {
+      "id": "thi_red_cave",
+      "name": "Tiny-Huge Island - Red Coin Cave Entrance",
+      "category": "Sub-area entrances",
+      "owner": "Tiny-Huge Island (Huge)",
+      "hint": "Tiny-huge island red coin cave entrance",
+      "vanilla": "thi_red_cave",
+      "short": "THI \u00b7 Red Cave Outside Entrance",
+      "protocol": 4,
+      "stream": 1,
+      "bit": 3,
+      "mapKey": "thi_red_cave"
+    },
+    {
+      "id": "jrb_ship",
+      "name": "Jolly Roger Bay - Sunken Ship Entrance",
+      "category": "Sub-area entrances",
+      "owner": "Jolly Roger Bay",
+      "hint": "Entrance to the jolly roger bay sunken ship",
+      "vanilla": "jrb_ship",
+      "short": "JRB \u00b7 Ship Outside Entrance",
+      "protocol": 6,
+      "stream": 1,
+      "bit": 5,
+      "mapKey": "jrb_ship"
+    },
+    {
+      "id": "lll_volcano",
+      "name": "Lethal Lava Land - Volcano Entrance",
+      "category": "Sub-area entrances",
+      "owner": "Lethal Lava Land",
+      "hint": "Lethal lava land volcano entrance",
+      "vanilla": "lll_volcano",
+      "short": "LLL \u00b7 Volcano Outside Entrance",
+      "protocol": 7,
+      "stream": 1,
+      "bit": 6,
+      "mapKey": "lll_volcano"
+    },
+    {
+      "id": "ssl_pyramid_side",
+      "name": "Shifting Sand Land - Pyramid Side Entrance",
+      "category": "Sub-area entrances",
+      "owner": "Shifting Sand Land",
+      "hint": "Side entrance of the shifting sand land pyramid",
+      "vanilla": "ssl_pyramid_lower",
+      "short": "SSL \u00b7 Pyramid Outside Side Entrance",
+      "protocol": 8,
+      "stream": 1,
+      "bit": 7,
+      "mapKey": "ssl_pyramid_side"
+    },
+    {
+      "id": "ssl_pyramid_top",
+      "name": "Shifting Sand Land - Pyramid Top Entrance",
+      "category": "Sub-area entrances",
+      "owner": "Shifting Sand Land",
+      "hint": "Top entrance of the shifting sand land pyramid",
+      "vanilla": "ssl_pyramid_upper",
+      "short": "SSL \u00b7 Pyramid Outside Top Entrance",
+      "protocol": 9,
+      "stream": 1,
+      "bit": 8,
+      "mapKey": "ssl_pyramid_top"
+    },
+    {
+      "id": "thi_wiggler",
+      "name": "Tiny-Huge Island - Wiggler's Cave Entrance",
+      "category": "Sub-area entrances",
+      "owner": "Tiny-Huge Island (Huge)",
+      "hint": "Tiny-huge island wiggler's cave entrance",
+      "vanilla": "thi_wiggler",
+      "short": "THI \u00b7 Wiggler's Cave Outside Entrance",
+      "protocol": 10,
+      "stream": 1,
+      "bit": 9,
+      "mapKey": "thi_wiggler"
+    },
+    {
+      "id": "bitdw_bowser",
+      "name": "Bowser in the Dark World - Bowser Arena Pipe",
+      "category": "Sub-area entrances",
+      "owner": "Bowser in the Dark World",
+      "hint": "Bowser in the dark world arena pipe",
+      "vanilla": "bowser_1",
+      "short": "BitDW \u00b7 Boss Pipe IN",
+      "protocol": 11,
+      "stream": 1,
+      "bit": 10,
+      "mapKey": "bitdw_bowser"
+    },
+    {
+      "id": "bitfs_bowser",
+      "name": "Bowser in the Fire Sea - Bowser Arena Funnel",
+      "category": "Sub-area entrances",
+      "owner": "Bowser in the Fire Sea",
+      "hint": "Bowser in the fire sea arena funnel",
+      "vanilla": "bowser_2",
+      "short": "BitFS \u00b7 Boss Funnel IN",
+      "protocol": 12,
+      "stream": 1,
+      "bit": 11,
+      "mapKey": "bitfs_bowser"
+    },
+    {
+      "id": "bits_bowser",
+      "name": "Bowser in the Sky - Bowser Arena Pipe",
+      "category": "Sub-area entrances",
+      "owner": "Bowser in the Sky",
+      "hint": "Bowser in the sky arena pipe",
+      "vanilla": "bowser_3",
+      "short": "BitS \u00b7 Boss Pipe IN",
+      "protocol": 13,
+      "stream": 1,
+      "bit": 12,
+      "mapKey": "bits_bowser"
+    },
+    {
+      "id": "ccm_slide_exit",
+      "name": "Cool, Cool Mountain - Secret Slide Exit",
+      "category": "Sub-area exits",
+      "owner": "ccm_slide",
+      "hint": "Cool, cool mountain slide exit",
+      "vanilla": "ccm_cabin",
+      "short": "CCM \u00b7 Slide Inside Exit",
+      "protocol": 21,
+      "stream": 1,
+      "bit": 20,
+      "mapKey": "ccm_slide_exit"
+    },
+    {
+      "id": "sl_igloo_exit",
+      "name": "Snowman's Land - Igloo Exit",
+      "category": "Sub-area exits",
+      "owner": "sl_igloo",
+      "hint": "Snowman's land igloo exit",
+      "vanilla": "sl_main",
+      "short": "SL \u00b7 Igloo Inside Exit",
+      "protocol": 22,
+      "stream": 1,
+      "bit": 21,
+      "mapKey": "sl_igloo_exit"
+    },
+    {
+      "id": "ttm_slide_exit",
+      "name": "Tall, Tall Mountain - Secret Slide Exit",
+      "category": "Sub-area exits",
+      "owner": "ttm_slide",
+      "hint": "Tall, tall mountain slide exit",
+      "vanilla": "ttm_main",
+      "short": "TTM \u00b7 Slide Inside Exit",
+      "protocol": 23,
+      "stream": 1,
+      "bit": 22,
+      "mapKey": "ttm_slide_exit"
+    },
+    {
+      "id": "thi_red_cave_exit",
+      "name": "Tiny-Huge Island - Red Coin Cave Exit",
+      "category": "Sub-area exits",
+      "owner": "thi_red_cave",
+      "hint": "Tiny-huge island red coin cave exit",
+      "vanilla": "thi_huge",
+      "short": "THI \u00b7 Red Cave Inside Exit",
+      "protocol": 24,
+      "stream": 1,
+      "bit": 23,
+      "mapKey": "thi_red_cave_exit"
+    },
+    {
+      "id": "pss_fall",
+      "name": "The Princess's Secret Slide - Fall",
+      "category": "Castle returns",
+      "owner": "The Princess's Secret Slide",
+      "hint": "Falling out of the princess's secret slide",
+      "vanilla": "castle_lobby_pss",
+      "short": "PSS \u00b7 Fall",
+      "protocol": 31,
+      "stream": 1,
+      "bit": 30,
+      "mapKey": "pss_fall"
+    },
+    {
+      "id": "totwc_fall",
+      "name": "Tower of the Wing Cap - Fall",
+      "category": "Castle returns",
+      "owner": "Tower of the Wing Cap",
+      "hint": "Falling out of the tower of the wing cap",
+      "vanilla": "castle_lobby_totwc",
+      "short": "Wing Cap \u00b7 Fall",
+      "protocol": 32,
+      "stream": 2,
+      "bit": 0,
+      "mapKey": "totwc_fall"
+    },
+    {
+      "id": "vcutm_fall",
+      "name": "Vanish Cap Under the Moat - Fall",
+      "category": "Castle returns",
+      "owner": "Vanish Cap Under the Moat",
+      "hint": "Falling out of vanish cap under the moat",
+      "vanilla": "castle_grounds_vcutm",
+      "short": "Vanish Cap \u00b7 Fall",
+      "protocol": 33,
+      "stream": 2,
+      "bit": 1,
+      "mapKey": "vcutm_fall"
+    },
+    {
+      "id": "cotmc_fall",
+      "name": "Cavern of the Metal Cap - Waterfall Exit",
+      "category": "Castle returns",
+      "owner": "Cavern of the Metal Cap",
+      "hint": "Cavern of the metal cap waterfall",
+      "vanilla": "castle_grounds_cotmc",
+      "short": "Metal Cap \u00b7 Waterfall Exit",
+      "protocol": 34,
+      "stream": 2,
+      "bit": 2,
+      "mapKey": "cotmc_fall"
+    },
+    {
+      "id": "ddd_fall",
+      "name": "Dire, Dire Docks - Moat Exit",
+      "category": "Castle returns",
+      "owner": "Dire, Dire Docks",
+      "hint": "Dire, dire docks moat exit",
+      "vanilla": "castle_grounds_ddd",
+      "short": "DDD \u00b7 Moat Exit",
+      "protocol": 35,
+      "stream": 2,
+      "bit": 3,
+      "mapKey": "ddd_fall"
+    },
+    {
+      "id": "wmotr_fall",
+      "name": "Wing Mario Over the Rainbow - Fall",
+      "category": "Castle returns",
+      "owner": "Wing Mario Over the Rainbow",
+      "hint": "Falling out of wing mario over the rainbow",
+      "vanilla": "castle_grounds_wmotr",
+      "short": "WMotR \u00b7 Fall",
+      "protocol": 36,
+      "stream": 2,
+      "bit": 4,
+      "mapKey": "wmotr_fall"
+    }
+  ],
+  "destinations": [
+    {
+      "id": "Bob-omb Battlefield",
+      "name": "Bob-omb Battlefield",
+      "short": "BoB"
+    },
+    {
+      "id": "Whomp's Fortress",
+      "name": "Whomp's Fortress",
+      "short": "WF"
+    },
+    {
+      "id": "Jolly Roger Bay",
+      "name": "Jolly Roger Bay",
+      "short": "JRB"
+    },
+    {
+      "id": "Cool, Cool Mountain",
+      "name": "Cool, Cool Mountain",
+      "short": "CCM"
+    },
+    {
+      "id": "Big Boo's Haunt",
+      "name": "Big Boo's Haunt",
+      "short": "BBH"
+    },
+    {
+      "id": "Hazy Maze Cave",
+      "name": "Hazy Maze Cave",
+      "short": "HMC"
+    },
+    {
+      "id": "Lethal Lava Land",
+      "name": "Lethal Lava Land",
+      "short": "LLL"
+    },
+    {
+      "id": "Shifting Sand Land",
+      "name": "Shifting Sand Land",
+      "short": "SSL"
+    },
+    {
+      "id": "Dire, Dire Docks",
+      "name": "Dire, Dire Docks",
+      "short": "DDD"
+    },
+    {
+      "id": "Snowman's Land",
+      "name": "Snowman's Land",
+      "short": "SL"
+    },
+    {
+      "id": "Wet-Dry World Low",
+      "name": "Wet-Dry World Low",
+      "short": "WDW Low"
+    },
+    {
+      "id": "Wet-Dry World Middle",
+      "name": "Wet-Dry World Middle",
+      "short": "WDW Middle"
+    },
+    {
+      "id": "Wet-Dry World High",
+      "name": "Wet-Dry World High",
+      "short": "WDW High"
+    },
+    {
+      "id": "Tall, Tall Mountain",
+      "name": "Tall, Tall Mountain",
+      "short": "TTM"
+    },
+    {
+      "id": "Tiny-Huge Island (Tiny)",
+      "name": "Tiny-Huge Island (Tiny)",
+      "short": "THI (Tiny)"
+    },
+    {
+      "id": "Tiny-Huge Island (Huge)",
+      "name": "Tiny-Huge Island (Huge)",
+      "short": "THI (Huge)"
+    },
+    {
+      "id": "Tick Tock Clock Stopped Entrance",
+      "name": "Tick Tock Clock Stopped Entrance",
+      "short": "TTC Stopped"
+    },
+    {
+      "id": "Tick Tock Clock Slow",
+      "name": "Tick Tock Clock Slow",
+      "short": "TTC Slow"
+    },
+    {
+      "id": "Tick Tock Clock Random",
+      "name": "Tick Tock Clock Random",
+      "short": "TTC Random"
+    },
+    {
+      "id": "Tick Tock Clock Fast",
+      "name": "Tick Tock Clock Fast",
+      "short": "TTC Fast"
+    },
+    {
+      "id": "Rainbow Ride",
+      "name": "Rainbow Ride",
+      "short": "RR"
+    },
+    {
+      "id": "Bowser in the Sky",
+      "name": "Bowser in the Sky",
+      "short": "BitS"
+    },
+    {
+      "id": "The Princess's Secret Slide",
+      "name": "The Princess's Secret Slide",
+      "short": "PSS"
+    },
+    {
+      "id": "The Secret Aquarium",
+      "name": "The Secret Aquarium",
+      "short": "Aquarium"
+    },
+    {
+      "id": "Bowser in the Dark World",
+      "name": "Bowser in the Dark World",
+      "short": "BitDW"
+    },
+    {
+      "id": "Tower of the Wing Cap",
+      "name": "Tower of the Wing Cap",
+      "short": "Wing Cap"
+    },
+    {
+      "id": "Cavern of the Metal Cap",
+      "name": "Cavern of the Metal Cap",
+      "short": "Metal Cap"
+    },
+    {
+      "id": "Vanish Cap Under the Moat",
+      "name": "Vanish Cap Under the Moat",
+      "short": "Vanish Cap"
+    },
+    {
+      "id": "Bowser in the Fire Sea",
+      "name": "Bowser in the Fire Sea",
+      "short": "BitFS"
+    },
+    {
+      "id": "Wing Mario Over the Rainbow",
+      "name": "Wing Mario Over the Rainbow",
+      "short": "WMotR"
+    },
+    {
+      "id": "ccm_slide",
+      "name": "Cool, Cool Mountain - Secret Slide",
+      "short": "CCM \u00b7 Slide Inside"
+    },
+    {
+      "id": "sl_igloo",
+      "name": "Snowman's Land - Igloo",
+      "short": "SL \u00b7 Igloo Inside"
+    },
+    {
+      "id": "ttm_slide",
+      "name": "Tall, Tall Mountain - Secret Slide",
+      "short": "TTM \u00b7 Slide Inside"
+    },
+    {
+      "id": "thi_red_cave",
+      "name": "Tiny-Huge Island - Red Coin Cave",
+      "short": "THI \u00b7 Red Cave Inside"
+    },
+    {
+      "id": "jrb_ship",
+      "name": "Jolly Roger Bay - Sunken Ship",
+      "short": "JRB \u00b7 Ship Inside"
+    },
+    {
+      "id": "lll_volcano",
+      "name": "Lethal Lava Land - Volcano",
+      "short": "LLL \u00b7 Volcano Inside"
+    },
+    {
+      "id": "ssl_pyramid_lower",
+      "name": "Shifting Sand Land - Pyramid",
+      "short": "SSL \u00b7 Pyramid Inside"
+    },
+    {
+      "id": "ssl_pyramid_upper",
+      "name": "Shifting Sand Land - Pyramid Top Entry",
+      "short": "SSL \u00b7 Pyramid Inside (Top Entry)"
+    },
+    {
+      "id": "thi_wiggler",
+      "name": "Tiny-Huge Island - Wiggler's Cave",
+      "short": "THI \u00b7 Wiggler's Cave Inside"
+    },
+    {
+      "id": "bowser_1",
+      "name": "Bowser in the Dark World - Bowser Arena",
+      "short": "BitDW \u00b7 Boss"
+    },
+    {
+      "id": "bowser_2",
+      "name": "Bowser in the Fire Sea - Bowser Arena",
+      "short": "BitFS \u00b7 Boss"
+    },
+    {
+      "id": "bowser_3",
+      "name": "Bowser in the Sky - Bowser Arena",
+      "short": "BitS \u00b7 Boss"
+    },
+    {
+      "id": "ccm_cabin",
+      "name": "Cool, Cool Mountain - Slide Exit",
+      "short": "CCM \u00b7 Slide Outside"
+    },
+    {
+      "id": "sl_main",
+      "name": "Snowman's Land - Igloo Entrance",
+      "short": "SL \u00b7 Igloo Outside"
+    },
+    {
+      "id": "ttm_main",
+      "name": "Tall, Tall Mountain - Slide Exit Alcove",
+      "short": "TTM \u00b7 Slide Outside (Alcove)"
+    },
+    {
+      "id": "thi_huge",
+      "name": "Tiny-Huge Island - Huge Tree Area",
+      "short": "THI \u00b7 Red Cave Outside (Huge Tree)"
+    },
+    {
+      "id": "castle_lobby_pss",
+      "name": "Castle lobby \u00b7 Secret Slide return",
+      "short": "Castle lobby \u00b7 Slide return"
+    },
+    {
+      "id": "castle_lobby_totwc",
+      "name": "Castle lobby \u00b7 Wing Cap return",
+      "short": "Castle lobby \u00b7 Wing Cap return"
+    },
+    {
+      "id": "castle_grounds_vcutm",
+      "name": "Castle grounds \u00b7 moat (Vanish Cap return)",
+      "short": "Castle grounds \u00b7 moat (Vanish Cap return)"
+    },
+    {
+      "id": "castle_grounds_cotmc",
+      "name": "Castle grounds \u00b7 waterfall",
+      "short": "Castle grounds \u00b7 waterfall"
+    },
+    {
+      "id": "castle_grounds_ddd",
+      "name": "Castle grounds \u00b7 moat (DDD return)",
+      "short": "Castle grounds \u00b7 moat (DDD return)"
+    },
+    {
+      "id": "castle_grounds_wmotr",
+      "name": "Castle grounds \u00b7 sky (Rainbow return)",
+      "short": "Castle grounds \u00b7 sky (Rainbow return)"
+    }
+  ],
+  "aliases": {
+    "ccm_cabin": "Cool, Cool Mountain",
+    "sl_main": "Snowman's Land",
+    "ttm_main": "Tall, Tall Mountain",
+    "thi_huge": "Tiny-Huge Island (Huge)"
+  },
+  "displayOrder": [
+    "normal:The Princess's Secret Slide",
+    "normal:Bob-omb Battlefield",
+    "normal:Whomp's Fortress",
+    "normal:Jolly Roger Bay",
+    "jrb_ship",
+    "normal:The Secret Aquarium",
+    "normal:Cool, Cool Mountain",
+    "ccm_slide",
+    "ccm_slide_exit",
+    "normal:Bowser in the Dark World",
+    "bitdw_bowser",
+    "normal:Big Boo's Haunt",
+    "normal:Hazy Maze Cave",
+    "normal:Cavern of the Metal Cap",
+    "normal:Lethal Lava Land",
+    "lll_volcano",
+    "normal:Shifting Sand Land",
+    "ssl_pyramid_side",
+    "ssl_pyramid_top",
+    "normal:Dire, Dire Docks",
+    "normal:Bowser in the Fire Sea",
+    "bitfs_bowser",
+    "normal:Snowman's Land",
+    "sl_igloo",
+    "sl_igloo_exit",
+    "normal:Wet-Dry World Low",
+    "normal:Wet-Dry World Middle",
+    "normal:Wet-Dry World High",
+    "normal:Tall, Tall Mountain",
+    "ttm_slide",
+    "ttm_slide_exit",
+    "normal:Tiny-Huge Island (Tiny)",
+    "normal:Tiny-Huge Island (Huge)",
+    "thi_red_cave",
+    "thi_red_cave_exit",
+    "thi_wiggler",
+    "normal:Tick Tock Clock Stopped Entrance",
+    "normal:Tick Tock Clock Slow",
+    "normal:Tick Tock Clock Random",
+    "normal:Tick Tock Clock Fast",
+    "normal:Rainbow Ride",
+    "normal:Wing Mario Over the Rainbow",
+    "normal:Bowser in the Sky",
+    "bits_bowser",
+    "normal:Tower of the Wing Cap",
+    "normal:Vanish Cap Under the Moat"
+  ],
+  "normal": {
+    "91": "Bob-omb Battlefield",
+    "241": "Whomp's Fortress",
+    "121": "Jolly Roger Bay",
+    "51": "Cool, Cool Mountain",
+    "41": "Big Boo's Haunt",
+    "71": "Hazy Maze Cave",
+    "221": "Lethal Lava Land",
+    "81": "Shifting Sand Land",
+    "231": "Dire, Dire Docks",
+    "101": "Snowman's Land",
+    "111": "Wet-Dry World Low",
+    "112": "Wet-Dry World Middle",
+    "113": "Wet-Dry World High",
+    "361": "Tall, Tall Mountain",
+    "132": "Tiny-Huge Island (Tiny)",
+    "131": "Tiny-Huge Island (Huge)",
+    "141": "Tick Tock Clock Stopped Entrance",
+    "142": "Tick Tock Clock Slow",
+    "143": "Tick Tock Clock Random",
+    "144": "Tick Tock Clock Fast",
+    "151": "Rainbow Ride",
+    "211": "Bowser in the Sky",
+    "271": "The Princess's Secret Slide",
+    "201": "The Secret Aquarium",
+    "171": "Bowser in the Dark World",
+    "291": "Tower of the Wing Cap",
+    "281": "Cavern of the Metal Cap",
+    "181": "Vanish Cap Under the Moat",
+    "191": "Bowser in the Fire Sea",
+    "311": "Wing Mario Over the Rainbow"
+  },
+  "abbreviations": {
+    "Bob-omb Battlefield": "BoB",
+    "Whomp's Fortress": "WF",
+    "Jolly Roger Bay": "JRB",
+    "Cool, Cool Mountain": "CCM",
+    "Big Boo's Haunt": "BBH",
+    "Hazy Maze Cave": "HMC",
+    "Lethal Lava Land": "LLL",
+    "Shifting Sand Land": "SSL",
+    "Dire, Dire Docks": "DDD",
+    "Snowman's Land": "SL",
+    "Wet-Dry World": "WDW",
+    "Tall, Tall Mountain": "TTM",
+    "Tiny-Huge Island": "THI",
+    "Tick Tock Clock": "TTC",
+    "Rainbow Ride": "RR",
+    "The Princess's Secret Slide": "PSS",
+    "The Secret Aquarium": "Aquarium",
+    "Bowser in the Dark World": "BitDW",
+    "Tower of the Wing Cap": "Wing Cap",
+    "Cavern of the Metal Cap": "Metal Cap",
+    "Vanish Cap Under the Moat": "Vanish Cap",
+    "Bowser in the Fire Sea": "BitFS",
+    "Wing Mario Over the Rainbow": "WMotR",
+    "Bowser in the Sky": "BitS"
+  }
+}
